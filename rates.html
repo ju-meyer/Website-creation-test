@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rates & Info | Valley Storage</title>
+  <meta name="description" content="Rates and storage information for Valley Storage in Lumsden, SK." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Valley Storage</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="rates.html" aria-current="page">Rates & Info</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Rates & Storage Information</h1>
+      <p class="lead">Simple, secure outdoor storage with clear options for your needs.</p>
+
+      <section class="card">
+        <h2>Estimated Storage Rates</h2>
+        <p class="note">Please contact us to confirm current availability and exact pricing.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Unit / Vehicle Type</th>
+              <th>Monthly Rate (CAD)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Small Trailer / Utility Unit</td>
+              <td>$60 - $80</td>
+            </tr>
+            <tr>
+              <td>Boat / Mid-Size Camper</td>
+              <td>$90 - $120</td>
+            </tr>
+            <tr>
+              <td>Large RV / Motorhome</td>
+              <td>$130 - $180</td>
+            </tr>
+            <tr>
+              <td>Commercial Vehicle Storage</td>
+              <td>Custom Quote</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>What’s Included</h2>
+        <ul>
+          <li>Outdoor parking in a secure fenced lot</li>
+          <li>Graveled surface for improved drainage and accessibility</li>
+          <li>24/7 video surveillance</li>
+          <li>Convenient location near Highway SK-11</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Need a Quote?</h2>
+        <p>
+          Tell us what you're storing and for how long, and we’ll recommend the best fit.
+          <a href="contact.html">Visit our contact page</a> to call or email us.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Valley Storage. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
